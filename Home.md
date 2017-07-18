@@ -6,7 +6,7 @@ It is supposed you have ran your simulation and in your folder you have unsteady
 
 In the following we had we had results of a free surface flow simulation of OWC (Oscillating Water Column) using two phase flow (air/water) solver. 
 
-In Paraview what we have to do to find the level height of water inside of the chamber would be:
+In Paraview what I did is to click on menu *Tools/Start Trace* and did the following steps and then again in menu by *Tools/Stop Trace* a python code wa generated. Then I add my scripts in the middle and some minor changes. To find water level inside of the chamber:
 
 1. Open *.foam* file.
 2. Convert to point data using *CellDataToPointData*.
